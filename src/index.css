@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Tajawal', sans-serif;
+  background-color: #080b14;
+  color: #eceef2;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* خلفية متدرجة متوهجة */
+.bg-aurora {
+  background:
+    radial-gradient(60% 50% at 80% 0%, rgba(51, 160, 255, 0.18) 0%, transparent 60%),
+    radial-gradient(50% 40% at 10% 10%, rgba(255, 125, 16, 0.12) 0%, transparent 60%),
+    radial-gradient(40% 30% at 50% 100%, rgba(28, 128, 245, 0.15) 0%, transparent 60%),
+    #080b14;
+}
+
+.glass {
+  background: rgba(15, 20, 34, 0.6);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-strong {
+  background: rgba(15, 20, 34, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #59bdff 0%, #33a0ff 50%, #ff9a37 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* شريط التمرير */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0f1422;
+}
+::-webkit-scrollbar-thumb {
+  background: #1c80f5;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #33a0ff;
+}
+
+/* تأثير توهج على البطاقات */
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px -15px rgba(51, 160, 255, 0.35);
+  border-color: rgba(51, 160, 255, 0.4);
+}
+
+/* تأثير لمعان */
+.shimmer-bg {
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.06), transparent);
+  background-size: 1000px 100%;
+}
